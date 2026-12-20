@@ -1,0 +1,24 @@
+:root{--paper:#faf9f4;--ink:#122e2c;--text:#425755;--accent:#096350;--mint:#c2f6d7;--line:#c6d0c9}
+*{box-sizing:border-box}body{margin:0 auto;max-width:76rem;padding-inline:clamp(1.125rem,5vw,4rem);background:var(--paper);color:var(--ink);font:1.0625rem/1.6 system-ui,sans-serif}
+header,nav,footer,footer div,.brand,.top,.foot,.jump{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+header,footer{padding-block:1.6rem;border-bottom:1px solid var(--line)}footer{border:0;border-top:1px solid var(--line);margin-top:4rem;font-size:.92rem}
+a{color:var(--accent);text-underline-offset:.23em}a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+.skip{position:absolute;top:-5rem}.skip:focus{top:1rem;background:var(--paper);padding:.5rem}
+nav a,.brand{text-decoration:none;color:var(--ink);font-weight:580}nav a:hover,[aria-current]{text-decoration:underline}
+.brand{gap:.6rem;letter-spacing:-.055em;font-weight:760;font-size:1.5rem}.brand svg{width:2.25rem;fill:var(--ink)}.brand path{stroke:var(--mint);stroke-width:2.7;stroke-linejoin:round;fill:none}
+h1,h2,.date{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em;line-height:1.03;margin:0}
+h1{font-size:clamp(3.6rem,7.6vw,6.9rem)}em{color:var(--accent)}h2{font-size:clamp(2rem,3.6vw,3rem)}
+h3{font-size:1.35rem;letter-spacing:-.04em;margin:1rem 0 .4rem}p{margin:.5rem 0 1.4rem;color:var(--text)}
+.hero,.steps{display:grid;align-items:center;grid-template-columns:1.15fr 1fr;gap:clamp(2rem,5vw,5rem)}
+.hero{padding-block:clamp(3rem,6vw,6rem)}.intro p:not(.kicker){max-width:29em;margin:1.7rem 0;font-size:1.18rem}
+.kicker,.steps b,.top,figcaption{font:650 .81rem/1.6 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.jump{display:inline-flex;color:white;border-radius:9rem;background:var(--ink);padding:.8rem 1.35rem;text-decoration:none;font-size:.98rem;font-weight:620}.jump:hover{background:var(--accent)}
+figure{margin:0;border-radius:1.3rem;position:relative;padding:clamp(2rem,4.8vw,4rem) 10% 1rem;background:repeating-linear-gradient(-45deg,#d3ecde,#d3ecde 1px,#e2f1e8 1px,#e2f1e8 8px)}
+.paper{background:var(--ink);border-radius:.9rem;color:var(--paper);padding:clamp(1.2rem,2.7vw,2rem);transform:rotate(-4deg);box-shadow:0 .9rem 0 -.23rem #73bd97,0 1.6rem 2.3rem -1.4rem #24413388}
+.top{color:var(--mint);font-size:.73rem;gap:.4rem}.date{margin:1.2rem 0;font-size:2rem}.date strong{font-weight:400;font-size:2.8em}
+.paper p{color:var(--paper);font-size:clamp(1.2rem,2vw,1.6rem);font-weight:550;line-height:1.2;letter-spacing:-.025em}.foot{justify-content:start;gap:.6rem;padding-top:1rem;border-top:1px solid #64847f;font-size:.95rem}
+figcaption{text-align:center;margin-top:2.6rem;font-size:.7rem}section{border-top:1px solid var(--line);padding-top:3rem}.steps{grid-template-columns:repeat(3,1fr);align-items:start;margin-top:2.5rem;gap:2rem}
+aside{border-left:3px solid var(--accent);padding-left:1rem;color:var(--text);margin-top:2rem}
+.copy{max-width:44rem;margin:4rem auto;overflow-wrap:anywhere}.copy h1{font-size:clamp(3rem,7vw,5.4rem);margin-bottom:1.8rem}.copy h2{margin:2.7rem 0 1rem;font-size:2rem}
+@media(max-width:48rem){.hero,.steps{grid-template-columns:1fr}.steps{gap:.5rem}figure{max-width:29rem;width:100%;margin:auto}nav,footer div{gap:1rem;font-size:.9rem}.brand{font-size:1.3rem}footer{align-items:start;flex-direction:column;gap:.7rem}}
+@media(max-width:24rem){header,nav{gap:.65rem}.brand{gap:.35rem}.top{font-size:.62rem}.foot{font-size:.83rem}.date{font-size:1.6rem}.paper{padding:1rem}h1{font-size:3rem}}
